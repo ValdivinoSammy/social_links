@@ -26,15 +26,14 @@ body {
 
 #header img {
     width: 150px;
-    height: 150px;
     margin-top: 15%;
 
-    background: linear-gradient(to right, #5578BA, #40a376);
+    background: linear-gradient(to right, #ba5555, #000000);
     border-radius: 50%;
 }
 
 #header h1 {
-    font-size: 45px;
+    font-size: 2.5rem;
     font-weight: normal;
     margin: 20px 0px;
 }
@@ -62,7 +61,7 @@ body {
 
 
     border-radius: 50px;
-    background: linear-gradient(to right, #5578BA, #40a376);
+    background: linear-gradient(to right, #ba5555, #000000);
 }
 
 .botoes p {
@@ -80,12 +79,13 @@ body {
 
 #contatos {
     width: 100%;
+    margin: 50px 0px 30px;
     display: flex;
     justify-content: space-around;
 }
 
 .bola {
-    background: linear-gradient(to right, #5578BA, #40a376);
+    background: linear-gradient(to right, #ba5555, #000000);
     padding: 15px;
     border-radius: 50%;
 
@@ -95,8 +95,7 @@ body {
 }
 
 .bola img {
-    width: 35px;
-    height: 30px;
+    height: 35px;
 }
 
 
@@ -123,12 +122,6 @@ a {
 
     #header img {
         width: 200px;
-        height: 200px;
     }
-
-    #contatos {
-        margin: 50px 0px 30px;
-    }
-
 
 }
